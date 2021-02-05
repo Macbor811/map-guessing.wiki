@@ -1,6 +1,3 @@
-# Map-Guessing Documentation
-
-## Endpoints
 
 ### Index
 Route: '/'  
@@ -92,21 +89,4 @@ Authorized: yes
 Route parameters: nr  
 
 Page showing the actual location of the random map fragment and the guessed location picked by user, and the distance between them as a score.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
