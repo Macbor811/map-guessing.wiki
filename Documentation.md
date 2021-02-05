@@ -54,6 +54,48 @@ Authorized: yes
 Creates a new game session or resumes current one. Redirects to current round page or shows game result in case of a finished game.
 
 
+### Game settings
+Route: '/game-settings'  
+Methods: GET, POST  
+Authorized: yes  
+
+**GET**  
+Page containing a form allowing users to customize a game session.
+
+**POST**  
+Form parameters: 'zoom', 'roundsCount', 'labelsEnabled', 'timeLimit'
+
+Inserts submitted parameters into session and redirects to game page to create a game.
+
+
+### Round
+Route: '/round/\<int:nr\>'  
+Methods: GET, POST  
+Authorized: yes  
+
+**GET**  
+Route parameters: nr  
+
+Page representing a single round of the game. Contains a random map fragment and a map allowing user to place their guess.
+
+**POST**  
+Form parameters: 'selectedCoords'  
+
+Submits coordinates guessed by user and redirects to round result page.
+
+
+### Round result
+Route: '/round/\<int:nr\>/result'  
+Methods: GET
+Authorized: yes  
+
+Route parameters: nr  
+
+Page showing the actual location of the random map fragment and the guessed location picked by user, and the distance between them as a score.
+
+
+
+
 
 
 
